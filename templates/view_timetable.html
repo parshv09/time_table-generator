@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Timetable</title>
+</head>
+<body>
+
+<h2>Class Timetable</h2>
+
+<table border="1" cellpadding="5">
+  <tr>
+    <th>Day</th>
+    <th>Time</th>
+    <th>Subject</th>
+  </tr>
+
+  {% for row in timetable %}
+  <tr>
+    <td>{{ row.day }}</td>
+    <td>{{ row.start_time }} - {{ row.end_time }}</td>
+    <td>{{ row.subject_name }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
